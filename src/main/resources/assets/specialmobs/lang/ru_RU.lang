@@ -1,0 +1,137 @@
+potion.potency.-10=-X
+potion.potency.-9=-IX
+potion.potency.-8=-VIII
+potion.potency.-7=-VII
+potion.potency.-6=-VI
+potion.potency.-5=-V
+potion.potency.-4=-IV
+potion.potency.-3=-III
+potion.potency.-2=-II
+potion.potency.-1=-I
+potion.potency.4=V
+potion.potency.5=VI
+potion.potency.6=VII
+potion.potency.7=VIII
+potion.potency.8=IX
+potion.potency.9=X
+
+entity.SpecialMobs.SMFireball.name=Огненный шар
+entity.SpecialMobs.SMFishHook.name=Рыболовный крючок
+
+entity.SpecialMobs.SpecialBlaze.name=Ифрит
+entity.SpecialMobs.CinderBlaze.name=Уголёк
+entity.SpecialMobs.ConflagrationBlaze.name=Разрушительное пламя
+entity.SpecialMobs.EmberBlaze.name=Пепельный
+entity.SpecialMobs.HellfireBlaze.name=Адский огонь
+entity.SpecialMobs.InfernoBlaze.name=Инферно
+entity.SpecialMobs.JoltBlaze.name=Тлеющий разряд
+entity.SpecialMobs.SmolderBlaze.name=Тлеющий 
+entity.SpecialMobs.WildfireBlaze.name=Дикий огонь
+
+entity.SpecialMobs.SpecialCaveSpider.name=Пещерный паук
+entity.SpecialMobs.BabyCaveSpider.name=Пещерный паучок
+entity.SpecialMobs.FlyingCaveSpider.name=Летающий пещерный паук
+entity.SpecialMobs.MotherCaveSpider.name=Мать пещерных пауков
+entity.SpecialMobs.ToughCaveSpider.name=Суровый пещерный паук
+entity.SpecialMobs.WebCaveSpider.name=Пещерный паутинник
+entity.SpecialMobs.WitchCaveSpider.name=Ведьмин пещерный паук
+
+entity.SpecialMobs.SpecialCreeper.name=Крипер
+entity.SpecialMobs.ArmorCreeper.name=Бронированный крипер
+entity.SpecialMobs.DarkCreeper.name=Тёмный крипер
+entity.SpecialMobs.DeathCreeper.name=Смертоносный крипер
+entity.SpecialMobs.DirtCreeper.name=Земляной крипер
+entity.SpecialMobs.DoomCreeper.name=Крипер рока
+entity.SpecialMobs.DrowningCreeper.name=Утопающий Крипер
+entity.SpecialMobs.EnderCreeper.name=Крипер эндера
+entity.SpecialMobs.FireCreeper.name=Огненный крипер
+entity.SpecialMobs.GravelCreeper.name=Гравиевый крипер
+entity.SpecialMobs.GravityCreeper.name=Крипер тяготения
+entity.SpecialMobs.JumpingCreeper.name=Пружинящий крипер
+entity.SpecialMobs.LightningCreeper.name=Крипер молнии
+entity.SpecialMobs.MiniCreeper.name=Маленький крипер
+entity.SpecialMobs.SplittingCreeper.name=Многоликий крипер
+
+entity.SpecialMobs.SpecialEnderman.name=Эндермен
+entity.SpecialMobs.BlindingEnderman.name=Слепящий эндэрмен
+entity.SpecialMobs.CursedEnderman.name=Проклятый Эндэрмен
+entity.SpecialMobs.IcyEnderman.name=Эндэрмен холода
+entity.SpecialMobs.LightningEnderman.name=Эндемен молнии
+entity.SpecialMobs.MiniEnderman.name=Маленький эндермер
+entity.SpecialMobs.MirageEnderman.name=Мираж
+entity.SpecialMobs.ThiefEnderman.name=Похититель душ
+
+entity.SpecialMobs.SpecialGhast.name=Гаст
+entity.SpecialMobs.BabyGhast.name=Детёныш гаста
+entity.SpecialMobs.FaintGhast.name=Тусклый гаст
+entity.SpecialMobs.FighterGhast.name=Боевой гаст
+entity.SpecialMobs.KingGhast.name=Король гастов
+entity.SpecialMobs.MiniGhast.name=Маленький гаст
+entity.SpecialMobs.QueenGhast.name=Королева гастов
+entity.SpecialMobs.UnholyGhast.name=Нечестивый гаст
+
+entity.SpecialMobs.SpecialPigZombie.name=Свинозомби
+entity.SpecialMobs.BrutishPigZombie.name=Зверский свинозомби
+entity.SpecialMobs.FishingPigZombie.name=Ловчий свинозомби
+entity.SpecialMobs.GiantPigZombie.name=Гигантский свинозомби
+entity.SpecialMobs.HungryPigZombie.name=Голодающий свинозомби
+entity.SpecialMobs.PlaguePigZombie.name=Чумной свинозомби
+entity.SpecialMobs.VampirePigZombie.name=Вампирский свинозомби
+
+entity.SpecialMobs.SpecialSilverfish.name=Чешуйница
+entity.SpecialMobs.BlindingSilverfish.name=Ослепляюща чешуйница
+entity.SpecialMobs.FishingSilverfish.name=Языкастая чешуйница
+entity.SpecialMobs.FlyingSilverfish.name=Парящая чешуйница
+entity.SpecialMobs.PoisonSilverfish.name=Ядовитая чешуйница
+entity.SpecialMobs.ToughSilverfish.name=Жесткая чешуйница
+
+entity.SpecialMobs.SpecialSkeleton.name=Скелет
+entity.SpecialMobs.BrutishSkeleton.name=Зверский скелет
+entity.SpecialMobs.FireSkeleton.name=Огненный скелет
+entity.SpecialMobs.GatlingSkeleton.name=Шквальный Скелет
+entity.SpecialMobs.GiantSkeleton.name=Гигантский скелет
+entity.SpecialMobs.NinjaSkeleton.name=Мимикрируюший скелет
+entity.SpecialMobs.PoisonSkeleton.name=Ядовитый скелет
+entity.SpecialMobs.SniperSkeleton.name=Меткий скелет
+entity.SpecialMobs.SpitfireSkeleton.name=Скелет-Огнепёк
+entity.SpecialMobs.ThiefSkeleton.name=Крадущий скелет
+
+entity.SpecialMobs.SpecialSlime.name=Слизень
+entity.SpecialMobs.BlackberrySlime.name=Ежевичный Слизень
+entity.SpecialMobs.BlueberrySlime.name=Черничный Слизень
+entity.SpecialMobs.CaramelSlime.name=Карамельный Слизень
+entity.SpecialMobs.GrapeSlime.name=Виноградный Слизень
+entity.SpecialMobs.LemonSlime.name=Лимонный Слизень
+entity.SpecialMobs.StrawberrySlime.name=Клубничный Слизень
+entity.SpecialMobs.WatermelonSlime.name=Арбузный Слизень
+
+entity.SpecialMobs.SpecialSpider.name=Паук
+entity.SpecialMobs.BabySpider.name=Паучок
+entity.SpecialMobs.DesertSpider.name=Песчаный паук
+entity.SpecialMobs.FlyingSpider.name=Летучий паук
+entity.SpecialMobs.GhostSpider.name=Призрачный паук
+entity.SpecialMobs.GiantSpider.name=Гигантский паук
+entity.SpecialMobs.HungrySpider.name=Голодающий паук
+entity.SpecialMobs.MotherSpider.name=Паучья королева
+entity.SpecialMobs.PaleSpider.name=Бледный паук
+entity.SpecialMobs.PoisonSpider.name=Ядовитый паук
+entity.SpecialMobs.SmallSpider.name=Маленький паук
+entity.SpecialMobs.ToughSpider.name=Суровый паук
+entity.SpecialMobs.WebSpider.name=Паутинник
+entity.SpecialMobs.WitchSpider.name=Ведьмин паук
+
+entity.SpecialMobs.SpecialWitch.name=Ведьма
+entity.SpecialMobs.DominationWitch.name=Повелительница
+entity.SpecialMobs.RageWitch.name=Владычица ярости
+entity.SpecialMobs.ShadowsWitch.name=Чародейка теней
+entity.SpecialMobs.UndeadWitch.name=Некромантка
+entity.SpecialMobs.WildsWitch.name=Дикая ведьма
+entity.SpecialMobs.WindWitch.name=Владычица Бурь
+
+entity.SpecialMobs.SpecialZombie.name=Зомби
+entity.SpecialMobs.BrutishZombie.name=Суровый зомби
+entity.SpecialMobs.FireZombie.name=Адский зомби
+entity.SpecialMobs.FishingZombie.name=Притягивающий зомби
+entity.SpecialMobs.GiantZombie.name=Гигантский зомби
+entity.SpecialMobs.HungryZombie.name=Голодающий зомби
+entity.SpecialMobs.PlagueZombie.name=Чумной зомби
